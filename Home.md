@@ -4,6 +4,7 @@
 * [Module Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Module-Settings)
 * [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)
 * [Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki#item-settings)
+* [Customizing Animations](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation)
 
 ## Item Settings  
 **On all item sheets, you can find the A-A button in the Title Bar. Clicking this opens the Animation Settings menu.**  
