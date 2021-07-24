@@ -16,3 +16,5 @@ If Midi-QOL is Active, more options are available:
 Some items will have animations played automatically solely based on the Item Name. This includes items like the Greataxe, Rapier, Longbow, etc. They will each play their corresponding animation automatically.  
 In the past, automatic recognition was based only on D&D 5e. As of release 0.5.0 I can now create system specific templates for automatically recognizing items. While I cannot do this all on my own, I will create a template for users to fill out and submit that I can use for implementation.  
   
+Item Settings  
+![](https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimateTabNEW.PNG)
