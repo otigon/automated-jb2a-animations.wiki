@@ -5,4 +5,4 @@
 * [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)
 * Item Settings
 
-Item Settings  
+## Item Settings  
