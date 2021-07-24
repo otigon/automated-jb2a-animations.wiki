@@ -52,4 +52,5 @@ With the **Customize Animation** box checked, you have the option to choose from
 * **Teleportation**: Special Teleportation effects
 * **Custom Sequences**: Custom Sequences that are outside of standard options 
 
-## Options
+## Options  
+All Animation Types have various settings to allow more customization on how they are played. These options vary depending on the [Animation Type](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation) chosen
