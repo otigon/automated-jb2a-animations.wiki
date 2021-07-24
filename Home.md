@@ -12,7 +12,7 @@
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/ItemTab.JPG">
 </p>  
   
-**Clicking on this button spawns the Animation Settings window.  **
+**Clicking on this button spawns the Animation Settings window.**
   
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimationSettings.JPG">
