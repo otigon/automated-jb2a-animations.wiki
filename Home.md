@@ -1,5 +1,10 @@
 # Welcome to the automated-jb2a-animations wiki!
 
+## Table of Contents  
+* Module Settings
+* Automatic Recognition
+* Item Settings
+
 ## Module Settings  
 * **Global Delay**: Delay the start of all animations in milliseconds. Generally useful to allow users to drag sheets out of the way to watch Animations. 
 * **Animation Previews**: Enables a preview of the Animation when the A-A Item Settings are open.  
@@ -17,4 +22,3 @@ Some items will have animations played automatically solely based on the Item Na
 In the past, automatic recognition was based only on D&D 5e. As of release 0.5.0 I can now create system specific templates for automatically recognizing items. While I cannot do this all on my own, I will create a template for users to fill out and submit that I can use for implementation.  
   
 Item Settings  
-![](https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimateTabNEW.PNG)
