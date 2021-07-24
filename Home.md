@@ -6,15 +6,14 @@
 * [Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki#item-settings)
 
 ## Item Settings  
-On all item sheets, you can find the A-A button in the Title Bar. Clicking this opens the Animation Settings menu.  
+**On all item sheets, you can find the A-A button in the Title Bar. Clicking this opens the Animation Settings menu.**  
 
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/ItemTab.JPG">
 </p>  
   
-<p align="center">
-Clicking on this button spawns the Animation Settings window.  
+**Clicking on this button spawns the Animation Settings window.  **
   
-
+<p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimationSettings.JPG">
 </p>  
