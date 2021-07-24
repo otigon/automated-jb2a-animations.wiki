@@ -19,8 +19,15 @@
 </p>  
   
 From this menu, there are several items to take note of.  
-1. If the item is an automatically recognized animation, you will see it noted in the Grey Box stating the _**XXX is recognized as the XXX animation**_  
-2. The TOP menu contains the Window Tabs for different settings:  
+  
+The TOP menu contains the Window Tabs for different settings:  
 * **Animations**: This is the Primary page where you can change all of the Item animation settings  
 * **Audio**: The Audio tab allows you to set specific audio for the item when it is used. (Will be updated soon)  
-* **TokenFX**: The TokenFX tab allows for Animations to be played on the SOURCE Token and TARGET Token.
+* **TokenFX**: The TokenFX tab allows for Animations to be played on the SOURCE Token and TARGET Token.  
+  
+1. If the item is an automatically recognized animation, you will see it noted in the Grey Box stating the _**XXX is recognized as the XXX animation**_  
+* Color options are available from the drop-down below this box to change the color of the automatically recognized animation.  
+2. **Check this box to disable Animations**: This checkbox allows you to disable all Animations on an Item  
+3. **Play Animation Underneath Token**: Toggle whether the Animation will be rendered ABOVE or BELOW the token.  
+4. **Override Animation**:  Enable a custom animation for this item.  
+
