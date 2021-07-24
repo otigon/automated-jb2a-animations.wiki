@@ -10,4 +10,10 @@ On all item sheets, you can find the A-A button in the Title Bar. Clicking this 
 
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/ItemTab.JPG">
-</p>
+</p>  
+  
+Clicking on this button spawns the Animation Settings window.  
+  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimationSettings.JPG">
+</p>  
