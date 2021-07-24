@@ -53,4 +53,13 @@ With the **Customize Animation** box checked, you have the option to choose from
 * **Custom Sequences**: Custom Sequences that are outside of standard options 
 
 ## Options  
-All Animation Types have various settings to allow more customization on how they are played. These options vary depending on the [Animation Type](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation) chosen
+All Animation Types have various settings to allow more customization on how they are played. These options vary depending on the [Animation Type](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation) chosen. 
+* **Loops**: Number for how many times the animation will loop. There is a hard cap at 25
+* **Loops Delay (ms)**: The time between animation loops in milliseconds
+* **Scale**: Change the scale of the animation. Most are automatically scaled by token size, and this provide more fine tuning.
+* **Radius**: Set the Radius of the effect based on the canvas size. Generally based around 5ft per square
+* **Custom Animation**: Allows the user to choose a custom animation outside of the JB2A menus pre-built into Automated Animations
+* **Enable Explosion**: Adds an explosive effect to the end of the Primary Animation. Also has it's own Custom Animation chooser
+* **Delay (ms)**: Sets the Delay for the explosion animation to help line it up correctly. Can be either a positive or negative number
+* **Delay (ms) After**: For the SOURCE TOKEN Animation on the TokenFX Tab. Delays the start of the Primary Animation. Can be either a positive or negative number
+* **Delay (ms) Start**: For the TARGET TOKEN Animation no the TokenFX Tab. Delays the start of the Target Animation. Can be either a positive or negative number
