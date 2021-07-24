@@ -36,7 +36,7 @@
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/CustomAnimation.JPG">
 </p> 
 
-With the **Customize Animation** box checked, you have the option to choose from a variety of Animations:  
+With the **Customize Animation** box checked, you have the option to choose from a variety of Animation Types:  
 * **Melee Weapon**: Options for JB2A Melee Weapon Animations
 * **Melee Damage**: Options for JB2A Generic Damage and Unarmed / Flurry of Blows animations
 * **Ranged Weapon**: Options for all JB2A Range Weapon animations
