@@ -35,3 +35,17 @@
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/CustomAnimation.JPG">
 </p> 
+
+With the **Customize Animation** box checked, you have the option to choose from a variety of Animations:  
+* **Melee Weapon**: Options for JB2A Melee Weapon Animations
+* **Melee Damage**: Options for JB2A Generic Damage and Unarmed / Flurry of Blows animations
+* **Ranged Weapon**: Options for all JB2A Range Weapon animations
+* **Creature Attack**: Options for the Bite and Claw JB2A animations
+* **Attack Spell**: Options for JB2A Attack Spells
+* **Healing Spell**: Options for JB2A Healing Spell animations
+* **Templates**: Options for items that have Templates on use
+* **Target Effects**: Options for Target ONLY effects
+* **Self Effects**: Options for Self ONLY effects
+* **Aura**: Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
+* **Teleportation**: Special Teleportation effects
+* **Custom Sequences**: Custom Sequences that are outside of standard options
