@@ -29,6 +29,6 @@
 > * Color options are available from the drop-down below this box to change the color of the automatically recognized animation.  
 2. **Check this box to disable Animations**: This checkbox allows you to disable all Animations on an Item  
 3. **Play Animation Underneath Token**: Toggle whether the Animation will be rendered ABOVE or BELOW the token.  
-4. **Override Animation**:  Enable a custom animation for this item.  
+4. [**Override Animation**](https://github.com/otigon/automated-jb2a-animations/wiki#custom-animation-sequences):  Enable a custom animation for this item.  
 
 ## Custom Animation Sequences
