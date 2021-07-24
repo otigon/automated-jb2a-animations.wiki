@@ -31,3 +31,4 @@
 3. **Play Animation Underneath Token**: Toggle whether the Animation will be rendered ABOVE or BELOW the token.  
 4. **Override Animation**:  Enable a custom animation for this item.  
 
+## Custom Animation Sequences
