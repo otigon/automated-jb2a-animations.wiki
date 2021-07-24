@@ -17,3 +17,4 @@
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimationSettings.JPG">
 </p>  
+  
