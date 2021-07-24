@@ -31,4 +31,7 @@
 3. **Play Animation Underneath Token**: Toggle whether the Animation will be rendered ABOVE or BELOW the token.  
 4. [**Customize Animation**](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation):  Enable a custom animation for this item.  
 
-## Customize Animation
+## Customize Animation  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/CustomAnimation.JPG">
+</p> 
