@@ -7,7 +7,7 @@
 * [Customizing Animations](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation)
 
 ## Item Settings  
-**On all item sheets, you can find the A-A button in the Title Bar. Clicking this opens the Animation Settings menu.**  
+**On all Item Sheets, you can find the A-A button in the Title Bar. Clicking this opens the Animation Settings menu.**  
 
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/ItemTab.JPG">
@@ -49,4 +49,6 @@ With the **Customize Animation** box checked, you have the option to choose from
 * **Self Effects**: Options for Self ONLY effects
 * **Aura**: Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
 * **Teleportation**: Special Teleportation effects
-* **Custom Sequences**: Custom Sequences that are outside of standard options
+* **Custom Sequences**: Custom Sequences that are outside of standard options 
+
+## Options
