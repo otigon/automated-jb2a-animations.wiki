@@ -6,3 +6,4 @@
 * [Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki#item-settings)
 
 ## Item Settings  
+![](https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/ItemTab.JPG)
