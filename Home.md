@@ -18,3 +18,5 @@
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimationSettings.JPG">
 </p>  
   
+From this menu, there are several items to take note of.  
+1. If the item is an automatically recognized animation, you will see it noted in the Grey Box stating the _**XXX** is recognized as the **XXX** animation_
