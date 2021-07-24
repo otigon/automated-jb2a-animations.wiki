@@ -18,9 +18,9 @@
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AnimationSettings.JPG">
 </p>  
   
-From this menu, there are several items to take note of.  
+**From this menu, there are several items to take note of.**  
   
-The TOP menu contains the Window Tabs for different settings:  
+**The TOP menu contains the Window Tabs for different settings:**  
 * **Animations**: This is the Primary page where you can change all of the Item animation settings  
 * **Audio**: The Audio tab allows you to set specific audio for the item when it is used. (Will be updated soon)  
 * **TokenFX**: The TokenFX tab allows for Animations to be played on the SOURCE Token and TARGET Token.  
