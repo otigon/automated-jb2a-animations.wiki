@@ -1,4 +1,4 @@
-# Welcome to the automated-jb2a-animations wiki!
+#Welcome to the automated-jb2a-animations wiki!
 
 Module Settings  
 - Global Delay: Delay the start of all animations in milliseconds. Generally useful to allow users to drag sheets out of the way to watch Animations.  
