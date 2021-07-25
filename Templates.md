@@ -10,7 +10,7 @@ Options:
 * **Remove Template after placement**: Removes the template after placement on the canvas
 * **Place as Tile** (Only available for Circular and Square template animations)  
 
-Place as Tile Options.
+Place as Tile Options.  
 **NOTE** This option requires the SOCKETLIB module to be installed and active. Otherwise players cannot use this option  
 * **Opacity**
 * **Place as Overhead Tile** (Foundry 0.8 required). Great for effects like Fog Cloud and Call Lightning
