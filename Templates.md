@@ -12,5 +12,6 @@ Options:
 
 Place as Tile Options.  
 **NOTE** This option requires the [**SOCKETLIB**](https://foundryvtt.com/packages/socketlib) module to be installed and active. Otherwise players cannot use this option  
+Placing as a tile gives the "persistent" effect for animations without having to leave the Template on the canvas
 * **Opacity**
 * **Place as Overhead Tile** (Foundry 0.8 required). Great for effects like Fog Cloud and Call Lightning
