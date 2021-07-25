@@ -49,7 +49,7 @@ With the **Customize Animation** box checked, you have the option to choose from
 * [**Target Effects**](https://github.com/otigon/automated-jb2a-animations/wiki/Self-Target-Effects): Options for Target ONLY effects
 * [**Self Effects**](https://github.com/otigon/automated-jb2a-animations/wiki/Self-and-Target-Effects): Options for Self ONLY effects
 * [**Aura**](https://github.com/otigon/automated-jb2a-animations/wiki/Auras): Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
-* **Teleportation**: Special Teleportation effects
+* [**Teleportation**](https://github.com/otigon/automated-jb2a-animations/wiki/Teleportation): Special Teleportation effects
 * **Custom Sequences**: Custom Sequences that are outside of standard options 
 
 ## Options  
