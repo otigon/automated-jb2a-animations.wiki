@@ -15,7 +15,7 @@ Attack Animations include:
 * **Scale** (Does not apply to Ranged Weapon and Attack Spell)
 * **Loops**
 * **Loops Delay (ms)**  
-Explosion Options
-* Radius
-* Delay (ms)
-* Explosion Audio: Delay and Volume
+**Explosion Options**
+* **Radius**
+* **Delay (ms)**
+* **Explosion Audio**: Delay and Volume
