@@ -48,7 +48,7 @@ With the **Customize Animation** box checked, you have the option to choose from
 * **Templates**: Options for items that have Templates on use
 * **Target Effects**: Options for Target ONLY effects
 * **Self Effects**: Options for Self ONLY effects
-* **Aura**: Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
+* [**Aura**](https://github.com/otigon/automated-jb2a-animations/wiki/Auras): Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
 * **Teleportation**: Special Teleportation effects
 * **Custom Sequences**: Custom Sequences that are outside of standard options 
 
