@@ -45,9 +45,9 @@ With the **Customize Animation** box checked, you have the option to choose from
 * [**Creature Attack**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for the Bite and Claw JB2A animations
 * [**Attack Spell**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Attack Spells
 * [**Healing Spells**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Healing Spell animations
-* **Templates**: Options for items that have Templates on use
-* **Target Effects**: Options for Target ONLY effects
-* **Self Effects**: Options for Self ONLY effects
+* [**Templates**](https://github.com/otigon/automated-jb2a-animations/wiki/Templates): Options for items that have Templates on use
+* [**Target Effects**](https://github.com/otigon/automated-jb2a-animations/wiki/Self-Target-Effects): Options for Target ONLY effects
+* [**Self Effects**](https://github.com/otigon/automated-jb2a-animations/wiki/Self-Target-Effects): Options for Self ONLY effects
 * [**Aura**](https://github.com/otigon/automated-jb2a-animations/wiki/Auras): Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
 * **Teleportation**: Special Teleportation effects
 * **Custom Sequences**: Custom Sequences that are outside of standard options 
