@@ -39,12 +39,12 @@
 </p> 
 
 With the **Customize Animation** box checked, you have the option to choose from a variety of Animation Types:  
-* **Melee Weapon**: Options for JB2A Melee Weapon Animations
-* **Melee Damage**: Options for JB2A Generic Damage and Unarmed / Flurry of Blows animations
-* **Ranged Weapon**: Options for all JB2A Range Weapon animations
-* **Creature Attack**: Options for the Bite and Claw JB2A animations
-* **Attack Spell**: Options for JB2A Attack Spells
-* **Healing Spell**: Options for JB2A Healing Spell animations
+* [**Melee Animation**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Melee Weapon Animations
+* [**Melee Damage**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Generic Damage and Unarmed / Flurry of Blows animations
+* [**Ranged Weapon**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for all JB2A Range Weapon animations
+* [**Creature Attack**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for the Bite and Claw JB2A animations
+* [**Attack Spell**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Attack Spells
+* [**Healing Spells**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Healing Spell animations
 * **Templates**: Options for items that have Templates on use
 * **Target Effects**: Options for Target ONLY effects
 * **Self Effects**: Options for Self ONLY effects
