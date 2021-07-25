@@ -14,7 +14,8 @@ Attack Animations include:
 * **Custom Animation Picker** (Does not currently apply to Ranged Weapon and Attack Spell)
 * **Scale** (Does not apply to Ranged Weapon and Attack Spell)
 * **Loops**
-* **Loops Delay (ms)**
-* Add Explosion with Options
-** Radius
-** Delay (ms)
+* **Loops Delay (ms)**  
+Explosion Options
+* Radius
+* Delay (ms)
+* Explosion Audio: Delay and Volume
