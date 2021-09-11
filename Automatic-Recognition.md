@@ -1,3 +1,5 @@
 ## Automatic Recognition  
-Some items will have animations played automatically solely based on the Item Name. This includes items like the Greataxe, Rapier, Longbow, etc. They will each play their corresponding animation automatically.  
-In the past, automatic recognition was based only on D&D 5e. As of release 0.5.0 I can now create system specific templates for automatically recognizing items. While I cannot do this all on my own, I will create a template for users to fill out and submit that I can use for implementation.  
+
+As of version 0.6.0, Automated Animation now has a built-in customizable Automatic Recognition system. The interface for this is located at the TOP of the Module Settings menu.
+
+ 
