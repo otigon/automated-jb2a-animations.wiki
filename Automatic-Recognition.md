@@ -6,7 +6,7 @@ As of version 0.6.0, Automated Animation now has a built-in customizable Automat
 
 Each Menu has separate features and functions:
 
-1. Melee
+**1. Melee**
 * For items that are "Melee" style attacks.
 * Option for Range Switch. The Animation will switch from a Melee to Range animation based on the distance to the target
 * You can Customize the Range Switch to use any Range animation you desire
