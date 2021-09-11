@@ -40,13 +40,13 @@ Each Menu has separate features and functions:
 **6. Presets**
 * Specific Sequences for effects such as Bless, Shield, Bardic Inspiration and Teleportation
 
-**OPTIONS**
+# **OPTIONS**
 * REPEAT - Repeats the animation
 * DELAY - Delay between each animation repeat (in milliseconds)
 * SCALE - Scales the animation
 * BELOW TOKEN - Check this box to render the animation BELOW the token
 * Custom File Path - File Picker so you can use any animation file
   
-**EXPORT/IMPORT**
+# **EXPORT/IMPORT**
 Export current Automatic Recognition settings
 Import Automatic Recognition settings
