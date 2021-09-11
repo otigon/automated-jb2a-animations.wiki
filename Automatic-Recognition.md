@@ -9,6 +9,7 @@ When entering an item name, it should match the item name that you want it to be
 1. This will IGNORE +1, +2, +3 for items. So settings the Preset animation for a Longsword will play that for a Longsword +1, Longsword +2 and Longsword +3.  
 2. Putting the same item name on different menus will not work. Only put one item name! Example: Dagger is listed in the Melee menu. Dagger should not be listed on any other menus. 
 
+# Menus
 Each Menu has separate features and functions:
 
 **1. Melee**
