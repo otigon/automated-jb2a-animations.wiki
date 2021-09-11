@@ -21,15 +21,15 @@ Each Menu has separate features and functions:
 * Choose to play animation on: Source Token, Target Token, Both, or Target Token with a default to Source Token if no tokens are targeted
 * Options available: Repeat, Delay, Scale, Below Token, Custom File Path
 
-4. Templates
+**4. Templates**
 * For Items that have a Template to place on the canvas when used.
 * Select the basic type of template that will be used: Square, Circle, Ray or Cone
 * Options available: Repeat, Delay, Below Token, Custom File Path
 * Advanced Options: Remove Template after placement, Place the effect as a Tile with the option to make it an Overhead Tile (with full options)
 
-5. Aura
+**5. Aura**
 * Utilizes the Custom Token Animations module by Kandashi
 * Options available: Scale, Tint, Ignore Targets, Below Token, Static, Opacity, Custom File Path
 
-6. Presets
+**6. Presets**
 * Specific Sequences for effects such as Bless, Shield, Bardic Inspiration and Teleportation
