@@ -13,6 +13,8 @@ After the 0.6 release, an updated was implemented to the Automatic Recognition s
 * The name comparison feature now uses an "includes()" method to compare against the item name  
 * Using "sword" in the auto-rec settings will capture all items with "sword" in the name.  
 * Using "greatsword" in the auto-rec settings will capture all items with "greatsword" in the name.  
+* This new method creates an array of names from the "Name" field on the auto-rec menu, then sorts them by **length** from longest to shortest, then begins the comparison against the item name  
+
 
 # Menus
 Each Menu has separate features and functions:
