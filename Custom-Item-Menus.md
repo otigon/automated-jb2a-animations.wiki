@@ -59,6 +59,8 @@ Custom: Choose the Animation/Variant/Color of the Range Switch Animation.
 AUTOMATIC: DnD5e and PF2e ONLY  
 MANUAL: Set the Grid Square/Hex distance from Target to use the Range Animation instead of Melee  
   
+* [Add Explosion](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#add-explosion)  
+  
 ## RANGE  
   
 ### NOTE: The Ranged Weapons and Attack Spells menus are now COMBINED in the Range Menu    
