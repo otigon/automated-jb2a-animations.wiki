@@ -58,6 +58,12 @@ AUTOMATIC: DnD5e and PF2e ONLY
 MANUAL: Set the Grid Square/Hex distance from Target to use the Range Animation instead of Melee  
   
 ## RANGE  
+  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newRange.jpg">
+</p>  
+  
+
 ## ON TOKEN  
 ## TEMPLATES  
 ## AURAS  
