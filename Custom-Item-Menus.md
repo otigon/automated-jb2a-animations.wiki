@@ -163,5 +163,10 @@ Define the Primary Animation to be used
 
 ### NOTE: Presets are for specific Sequence Effects that do not fall into other categories  
   
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newPresets.jpg">
+</p>  
+  
+
 **CHOOSE A PRESET:** Choose the type of Preset to be used  
 **OPTIONS:** Options for each Preset vary, but ensure that all fields are populated  
