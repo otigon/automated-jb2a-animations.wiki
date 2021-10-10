@@ -37,6 +37,8 @@ As shown above, there are several options available in the **General Settings**
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newMelee.jpg">
 </p>  
   
+### NOTE: The GENERIC Damage Menu is now merged into the MELEE Menu  
+  
 **ANIMATION**  
 Define the Primary Animation to be used  
 * **TYPE:** Choose between Weapon and Generic Damage (Generic for JB2A Patreon ONLY)  
