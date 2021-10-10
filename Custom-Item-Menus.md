@@ -124,7 +124,7 @@ Define the Primary Animation to be used
 ## TEMPLATES  
   
 <p align="center">
-  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/.jpg">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newTemplates.jpg">
 </p>  
   
 * **TEMPLATE TYPE:** Choose the TYPE of Template defined on the Item. 
