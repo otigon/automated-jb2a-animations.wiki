@@ -42,7 +42,7 @@ As shown above, there are several options available in the **General Settings**
 **ANIMATION**  
 Define the Primary Animation to be used  
 * **TYPE:** Choose between Weapon and Generic Damage (Generic for JB2A Patreon ONLY)  
-* **Animation:** Choose and Animation  
+* **Animation:** Choose an Animation  
 * **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
 * **Repeat:** Number of times the Animation should repeat itself  
 * **Delay:** Delay between REPEATS  
@@ -70,7 +70,7 @@ MANUAL: Set the Grid Square/Hex distance from Target to use the Range Animation 
 **ANIMATION**  
 Define the Primary Animation to be used  
 * **TYPE:** Choose between Weapon and Spells  
-* **Animation:** Choose and Animation  
+* **Animation:** Choose an Animation  
 * **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
 * **Repeat:** Number of times the Animation should repeat itself  
 * **Delay:** Delay between REPEATS  
@@ -82,7 +82,23 @@ Define the Primary Animation to be used
 
 <p align="center">
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newRange.jpg">
-</p>   
-#T# EMPLATES  
+</p>  
+  
+**ANIMATION**  
+Define the Primary Animation to be used  
+* **PLAY ON:** Define how the Animation should be played. OPTIONS: Source, Target, Target Default Self, Both  
+**Source:** The Animation ONLY plays on the **"casting"** token  
+**Target:** The Animation ONLY plays on the **"targeted"** token  
+**Target Default Self:** The Animation plays ONLY on the Target if there is one, otherwise will play on the Source Token  
+**Both:** The Animation plays on BOTH the Target and Source token  
+* **TYPE:** Choose between Spells, Creature Attacks or Explosions  
+* **Animation:** Choose an Animation  
+* **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
+* **Repeat:** Number of times the Animation should repeat itself  
+* **Delay:** Delay between REPEATS  
+* **Scale:** Adjust the Scale of the Animation  
+* **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
+  
+## TEMPLATES
 ## AURAS  
 ## PRESETS  
