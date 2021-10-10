@@ -39,18 +39,12 @@
 </p> 
 
 With the **Customize Animation** box checked, you have the option to choose from a variety of Animation Types:  
-* [**Melee Animation**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Melee Weapon Animations
-* [**Melee Damage**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Generic Damage and Unarmed / Flurry of Blows animations
-* [**Ranged Weapon**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for all JB2A Range Weapon animations
-* [**Creature Attack**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for the Bite and Claw JB2A animations
-* [**Attack Spell**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Attack Spells
-* [**Healing Spells**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Healing Spell animations
+* [**Melee**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Melee Weapon Animations
+* [**Ranged**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for all JB2A Range Weapon animations
+* [**On Token**](https://github.com/otigon/automated-jb2a-animations/wiki/Attack-Animations): Options for JB2A Healing Spell animations
 * [**Templates**](https://github.com/otigon/automated-jb2a-animations/wiki/Templates): Options for items that have Templates on use
-* [**Target Effects**](https://github.com/otigon/automated-jb2a-animations/wiki/Self-Target-Effects): Options for Target ONLY effects
-* [**Self Effects**](https://github.com/otigon/automated-jb2a-animations/wiki/Self-and-Target-Effects): Options for Self ONLY effects
 * [**Aura**](https://github.com/otigon/automated-jb2a-animations/wiki/Auras): Options for setting Auras automatically. Requires the **Custom Token Animations** module by Kandashi
-* [**Teleportation**](https://github.com/otigon/automated-jb2a-animations/wiki/Teleportation): Special Teleportation effects
-* **Custom Sequences**: Custom Sequences that are outside of standard options 
+* **Presets**: Custom Sequences that are outside of standard options 
 
 ## Options  
 All Animation Types have various settings to allow more customization on how they are played. These options vary depending on the [Animation Type](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation) chosen. 
