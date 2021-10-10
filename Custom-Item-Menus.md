@@ -77,6 +77,8 @@ Define the Primary Animation to be used
 * **Repeat:** Number of times the Animation should repeat itself  
 * **Delay:** Delay between REPEATS  
   
+* [Add Explosion](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#add-explosion)  
+  
 ## ON TOKEN  
   
 ### NOTE: The Creature, Healing Spells, Self and Target Effects Menus are now COMBINED in the On Token Menu     
@@ -100,6 +102,8 @@ Define the Primary Animation to be used
 * **Delay:** Delay between REPEATS  
 * **Scale:** Adjust the Scale of the Animation  
 * **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
+  
+* [Add Explosion](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#add-explosion)  
   
 ## ADD EXPLOSION  
   
