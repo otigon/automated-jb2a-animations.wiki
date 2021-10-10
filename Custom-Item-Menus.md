@@ -127,12 +127,41 @@ Define the Primary Animation to be used
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newTemplates.jpg">
 </p>  
   
+**ANIMATION**  
+Define the Primary Animation to be used  
 * **TEMPLATE TYPE:** Choose the TYPE of Template defined on the Item. 
 * **Animation:** Choose an Animation  
 * **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
-* **Delay:** Use this option to help "time" the explosion to occur when you want it to    
-* **Radius:** Adjust the Size of the Explosion by the number of Grid Squares as RADIUS  
+* **Repeat:** Number of times the Animation should repeat itself  
+* **Delay:** Use this option to help "time" the explosion to occur when you want it to  
+* **REMOVE TEMPLATE:** If checked, the Template will be removed after placement on the Canvas  
 * **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
+* **PERSISTENT:** If Checked, the animation will PERSIST on the Canvas until removed with the Sequencer Effect Manager. This is found on the First LEFT HAND menu. GM's can delete all effects, and Players (with at LEAST trusted permissions) can delete their own effects.  
+  
+### NOTE: The OVERHEAD Option is only available for Circle and Square type templates  
+* **MAKE OVERHEAD:**  
+Enabling this options will create and Overhead Tile with the animation. The SOCKETLIB Module is required to allow Players to place this type of effect. It can be Removed using the Tile Layer Foreground Layer option  
   
 ## AURAS  
+  
+### NOTE: Auras are removed by using the SEQUENCER EFFECT MANAGER  
+  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newAuras.jpg">
+</p>  
+  
+**ANIMATION**  
+Define the Primary Animation to be used  
+* **Animation:** Choose an Animation  
+* **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
+* **Radius:** Adjust the Size of the Explosion by the number of Grid Squares as RADIUS  
+* **OPACITY:** Set the Opacity/Alpha of the animation  
+* **IGNORE TARGETS:** If checked, targets will be ignored when the Item is used  
+* **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
+  
 ## PRESETS  
+
+### NOTE: Presets are for specific Sequence Effects that do not fall into other categories  
+  
+**CHOOSE A PRESET:** Choose the type of Preset to be used  
+**OPTIONS:** Options for each Preset vary, but ensure that all fields are populated  
