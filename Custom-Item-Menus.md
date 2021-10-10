@@ -32,6 +32,31 @@ As shown above, there are several options available in the **General Settings**
 * **PRESETS**  
   
 ## MELEE  
+  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newMelee.jpg">
+</p>  
+  
+**ANIMATION**  
+Define the Primary Animation to be used  
+* **TYPE:** Choose between Weapon and Generic Damage (Generic for JB2A Patreon ONLY)  
+* **Animation:** Choose and Animation  
+* **Repeat:** Number of times the Animation should repeat itself  
+* **Delay:** Delay between REPEATS  
+* **Scale:** Adjust the Scale of the Animation  
+* **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
+* **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
+  
+**RANGE ANIMATION SWITCH**  
+Defines the Animation Switch if you are not directly next to your Target  
+* **Range Switch:** DEFAULT: ENABLED; Options: Disable / Custom  
+ENABLED: If a RANGE variant animation of the Melee Weapon is present, it will use that.  
+Custom: Choose the Animation/Variant/Color of the Range Switch Animation.  
+  
+* **Range Detection:** DEFAULT: AUTOMATIC; Option: Manual  
+AUTOMATIC: DnD5e and PF2e ONLY  
+MANUAL: Set the Grid Square/Hex distance from Target to use the Range Animation instead of Melee  
+  
 ## RANGE  
 ## ON TOKEN  
 ## TEMPLATES  
