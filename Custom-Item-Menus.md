@@ -21,4 +21,13 @@ As shown above, there are several options available in the **General Settings**
 3. **Animate from Ammunition:** DND 5E ONLY option. If the item uses ammunition, you can check this to use the Animation defined on that AMMO item instead.  
 4. **Customize Animation:** Check this box to uniquely define a custom animation for this item. This OVERRIDES any Automatic Recognition for the Item.  
   
-# CUSTOMIZE MENUS
+# CUSTOMIZE ANIMATION MENUS  
+  
+**OPTIONS**  
+* **MELEE**  
+* **RANGE**  
+* **ON TOKEN**  
+* **TEMPLATES**  
+* **AURAS**  
+* **PRESETS**  
+  
