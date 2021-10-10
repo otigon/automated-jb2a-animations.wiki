@@ -99,6 +99,22 @@ Define the Primary Animation to be used
 * **Scale:** Adjust the Scale of the Animation  
 * **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
   
+## ADD EXPLOSION  
+  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newAddExplosion.jpg">
+</p>  
+  
+### NOTE: Explosions can be added to the 3 Menu choices outlined above: Melee, Range, On Token  
+  
+* **Animation:** Choose an Animation  
+* **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
+* **Delay:** Use this option to help "time" the explosion to occur when you want it to    
+* **Radius:** Adjust the Size of the Explosion by the number of Grid Squares as RADIUS  
+* **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
+  
+* **AUDIO:** Check this box to choose and Audio file to play with the Explosion  
+  
 ## TEMPLATES
 ## AURAS  
 ## PRESETS  
