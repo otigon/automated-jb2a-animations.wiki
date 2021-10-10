@@ -31,3 +31,9 @@ As shown above, there are several options available in the **General Settings**
 * **AURAS**  
 * **PRESETS**  
   
+## MELEE  
+## RANGE  
+## ON TOKEN  
+## TEMPLATES  
+## AURAS  
+## PRESETS  
