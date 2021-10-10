@@ -24,12 +24,12 @@ As shown above, there are several options available in the **General Settings**
 # CUSTOMIZE ANIMATION MENUS  
   
 **OPTIONS**  
-* **MELEE**  
-* **RANGE**  
-* **ON TOKEN**  
-* **TEMPLATES**  
-* **AURAS**  
-* **PRESETS**  
+* [MELEE](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#melee)    
+* [RANGE](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#range)  
+* [ON TOKEN](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#on-token)  
+* [TEMPLATES](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#templates)  
+* [AURAS](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#auras)  
+* [PRESETS](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#presets)  
   
 ## MELEE  
   
