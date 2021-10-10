@@ -69,14 +69,20 @@ MANUAL: Set the Grid Square/Hex distance from Target to use the Range Animation 
   
 **ANIMATION**  
 Define the Primary Animation to be used  
-* **TYPE:** Choose between Weapon and Generic Damage (Generic for JB2A Patreon ONLY)  
+* **TYPE:** Choose between Weapon and Spells  
 * **Animation:** Choose and Animation  
 * **Variant/Color:** Choose the Variant and Color of the Animation. Not all animations have multiple variants!  
 * **Repeat:** Number of times the Animation should repeat itself  
 * **Delay:** Delay between REPEATS  
   
-
 ## ON TOKEN  
-## TEMPLATES  
+  
+### NOTE: The Creature, Healing Spells, Self and Target Effects Menus are now COMBINED in the On Token Menu     
+  
+
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newRange.jpg">
+</p>   
+#T# EMPLATES  
 ## AURAS  
 ## PRESETS  
