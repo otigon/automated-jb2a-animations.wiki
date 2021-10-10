@@ -2,7 +2,7 @@
 
 #**Contents**  
 
-* [Overview](https://github.com/otigon/automated-jb2a-animations/wiki/Overview)
+* [Overview](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#overview)
 * General Options
 * Customize Menus  
   
