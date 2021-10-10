@@ -5,7 +5,8 @@
 * Overview
 * General Options
 * Customize Menus  
-
+  
+# OVERVIEW
 Clicking the A-A button on and item's title bar opens the customization menu.  
   
 <p align="center">
