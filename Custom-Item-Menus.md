@@ -4,7 +4,7 @@
 
 * [Overview](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#overview)  
 * [General Options](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#general-options)  
-* [Customize Menus](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#customize-menus)  
+* [Customize Animation Menus](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus#customize-animation-menus)  
   
 # OVERVIEW
 Clicking the A-A button on and item's title bar opens the customization menu.  
