@@ -17,7 +17,7 @@ The Automatic Recognition menu is located in the Module Settings. If you are a n
   
 This menu will set the "default" animation for an item, which can be further customized on each item. For example: You can set "Sword" in as an automatic recognition setting in its Melee menu, then any item with "sword" in the name will utilize that as it's base animation. You can then change the color, variant, and a few other options on individual items without fully customizing them.  
   
-### Custom Item Settings  
+### [Custom Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus)  
 Each Item can be customized by Animation, Sound and Source/Target Effects. This menu can be accessed on each item by the "A-A" button on its Title Bar  
 
 ## Item Settings  
