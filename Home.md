@@ -10,7 +10,7 @@
 ## Module Overview  
 Automated Animations is separated into two sections:  
 1. [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)  
-2. Custom Item Settings  
+2. [Custom Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus)  
 
 ### Automatic Recognition  
 The Automatic Recognition menu is located in the Module Settings. If you are a new user, this is where you want to start. I have prepopulated the list with approximately 35 Animations based on DnD 5e.  
