@@ -136,11 +136,13 @@ Define the Primary Animation to be used
 * **Delay:** Use this option to help "time" the explosion to occur when you want it to  
 * **REMOVE TEMPLATE:** If checked, the Template will be removed after placement on the Canvas  
 * **Custom:** Check this box to select a CUSTOM animation from either a File Path, or copy/paste a Database Path from the Sequencer Database Viewer  
-* **PERSISTENT:** If Checked, the animation will PERSIST on the Canvas until removed with the Sequencer Effect Manager. This is found on the First LEFT HAND menu. GM's can delete all effects, and Players (with at LEAST trusted permissions) can delete their own effects.  
-  
-### NOTE: The OVERHEAD Option is only available for Circle and Square type templates  
-* **MAKE OVERHEAD:**  
-Enabling this options will create and Overhead Tile with the animation. The SOCKETLIB Module is required to allow Players to place this type of effect. It can be Removed using the Tile Layer Foreground Layer option  
+* **PERSISTENT:** If Checked, the animation will PERSIST on the Canvas until removed.  
+* **Persistent Type:** When the PERSISTENT option is checked, you can choose how you want the effect to be placed with the following options:  
+Circle and Square Template Options ONLY:
+**Overhead Tile:** Creates the effect as a Foundry Overhead Tile, and populates with options to set the Opacity of the effect, Occlusion Mode and Alpha for the effect. This requires the SOCKETLIB module to allow players to place the tiles on the canvas.
+**Ground Tile:** Creates the effect as a Foundry Tile below the tokens.  
+All Template options can use:
+**Sequencer Effect:** Places the effect on the Canvas using SEQUENCER. To delete this effect, use the Sequencer Effect Manager. This is found on the First LEFT HAND menu. GM's can delete all effects, and Players (with at LEAST trusted permissions) can delete their own effects.  
   
 ## AURAS  
   
