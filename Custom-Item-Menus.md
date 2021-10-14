@@ -85,7 +85,7 @@ Define the Primary Animation to be used
   
 
 <p align="center">
-  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newRange.jpg">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newOnToken.jpg">
 </p>  
   
 **ANIMATION**  
