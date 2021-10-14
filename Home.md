@@ -9,10 +9,10 @@
 
 ## Module Overview  
 Automated Animations is separated into two sections:  
-1. [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)  
-2. [Custom Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus)  
+1. Automatic Recognition  
+2. Custom Item Settings  
 
-### Automatic Recognition  
+### [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)  
 The Automatic Recognition menu is located in the Module Settings. If you are a new user, this is where you want to start. I have prepopulated the list with approximately 35 Animations based on DnD 5e.  
   
 This menu will set the "default" animation for an item, which can be further customized on each item. For example: You can set "Sword" in as an automatic recognition setting in its Melee menu, then any item with "sword" in the name will utilize that as it's base animation. You can then change the color, variant, and a few other options on individual items without fully customizing them.  
