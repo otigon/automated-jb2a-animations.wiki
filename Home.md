@@ -40,7 +40,8 @@ Each Item can be customized by Animation, Sound and Source/Target Effects. This 
 * **Source/Target FX**: The Source/Target FX tab allows for Animations to be played on the SOURCE Token and TARGET Token.  
   
 1. If the item is an automatically recognized animation, you will see it noted in the Grey Box stating the _**XXX is configured in the Global Settings**_  
-> * Color options are available from the drop-down below this box to change the color of the automatically recognized animation. This typically requires the JB2A Patreon module to be installed.
-2. **Check this box to disable Animations**: This checkbox allows you to disable all Animations on an Item  
-3. **Play Animation Underneath Token**: Toggle whether the Animation will be rendered ABOVE or BELOW the token.  
-4. [**Customize Animation**](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation):  Enable a custom animation for this item.  
+> * Check the **Override Automatic Settings** box to change some of the settings on this individual item as a fast way to customize it from the Automatic Settings.
+2. **Disable Animation**: This checkbox allows you to disable all Animations on an Item  
+3. **Play Below Token**: Toggle whether the Animation will be rendered ABOVE or BELOW the token.  This will not show for Automatically Recognized items  unless you "customize" the animation
+4. **Animate from Ammunition:** SOME items will have this option. If the item uses Ammunition and you have it configured as a resource consumption, it will use the Animation from that ammunition instead. Example: Fire Arrows from a Longbow can play fire arrows animation versus a standard arrow.
+5. [**Customize Animation**](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation):  Enable a custom animation for this item.  
