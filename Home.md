@@ -3,7 +3,7 @@
 ## Table of Contents  
 * [Module Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Module-Settings)
 * [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)
-* [General Settings](https://github.com/otigon/automated-jb2a-animations/wiki#item-settings)
+* [General Settings](https://github.com/otigon/automated-jb2a-animations/wiki#general-settings)
 * [Customizing Animations](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation)
 * [Animation Options](https://github.com/otigon/automated-jb2a-animations/wiki#options)
 
@@ -20,7 +20,7 @@ This menu will set the "default" animation for an item, which can be further cus
 ### [Custom Item Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Custom-Item-Menus)  
 Each Item can be customized by Animation, Sound and Source/Target Effects. This menu can be accessed on each item by the "A-A" button on its Title Bar  
 
-## Item Settings  
+## General Settings  
 **On all Item Sheets, you can find the A-A button in the Title Bar. Clicking this opens the Animation Settings menu.**  
 
 <p align="center">
