@@ -9,7 +9,7 @@
 
 ## Module Overview  
 Automated Animations is separated into two sections:  
-1. Automatic Recognition  
+1. [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)  
 2. Custom Item Settings  
 
 ### Automatic Recognition  
