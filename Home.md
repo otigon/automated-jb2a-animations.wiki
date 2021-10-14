@@ -3,9 +3,8 @@
 ## Table of Contents  
 * [Module Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Module-Settings)
 * [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)
-* [General Settings](https://github.com/otigon/automated-jb2a-animations/wiki#general-settings)
 * [Customizing Animations](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation)
-* [Animation Options](https://github.com/otigon/automated-jb2a-animations/wiki#options)
+* [General Settings](https://github.com/otigon/automated-jb2a-animations/wiki#general-settings)
 
 ## Module Overview  
 Automated Animations is separated into two sections:  
