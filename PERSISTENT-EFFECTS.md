@@ -15,4 +15,4 @@ If the effect was placed as a Sequencer Effect, you should use the Sequencer Eff
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/newGeneral.jpg">
 </p>  
   
-** The GM can delete all Persistent Sequencer effects on the canvas. PLAYERS can delete their own if they have at LEAST Trusted Permissions.
+** The GM can delete all Persistent Sequencer effects on the canvas. PLAYERS can delete their own if they have at LEAST Trusted Permissions.**
