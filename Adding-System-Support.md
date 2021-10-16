@@ -15,9 +15,13 @@ What this means is that many systems do not pass the required data to allow Auto
   
 Let's look at an easy example using the Pathfinder 1 system:  
   
-First, let's start by logging the hooks to the browser Console using this macro:  
-**CONFIG.debug.hooks = !CONFIG.debug.hooks;**  
-**if (CONFIG.debug.hooks)**  
-    **console.log("NOW LISTENING TO ALL HOOK CALLS!");**  
-**else**  
-    **console.log("HOOK LISTENING DISABLED.");**  
+## Pathfinder 1 example  
+First, let's start by logging the hooks to the browser Console by entering this in the console:  
+**CONFIG.debug.hooks = true**  
+I'll target a token and roll an item, in this instance a Shortsword.  
+In the Console, you will see the **createChatMessage** hook after you roll the item:  
+  
+Here you will see that the PF1 system logs the Item used in the chat message under **itemSource**. We can grab the Item ID from here!  
+Under **data** you will find **speaker.token** which gives us the Token ID that used the item.  
+Under **user** you will find a list of **targets** as a Set.  
+Given the information above, we now have enough data to get Automated Animations up and running
