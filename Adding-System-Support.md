@@ -15,9 +15,9 @@ What this means is that many systems do not pass the required data to allow Auto
   
 Let's look at an easy example using the Pathfinder 1 system:  
   
-First, let's start by logging the hooks to the browser Console using this:  
-**CONFIG.debug.hooks = !CONFIG.debug.hooks;**
-**if (CONFIG.debug.hooks)**
-    **console.log("NOW LISTENING TO ALL HOOK CALLS!");**
-**else**
-    **console.log("HOOK LISTENING DISABLED.");**
+First, let's start by logging the hooks to the browser Console using this macro:  
+**CONFIG.debug.hooks = !CONFIG.debug.hooks;**  
+**if (CONFIG.debug.hooks)**  
+    **console.log("NOW LISTENING TO ALL HOOK CALLS!");**  
+**else**  
+    **console.log("HOOK LISTENING DISABLED.");**  
