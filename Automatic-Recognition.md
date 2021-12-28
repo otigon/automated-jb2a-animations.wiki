@@ -56,4 +56,10 @@ Each Menu has separate features and functions:
   
 # **EXPORT/IMPORT**
 Export current Automatic Recognition settings
-Import Automatic Recognition settings
+Import Automatic Recognition settings  
+  
+#Expand/Add/Delete/Duplicate  
+* Expand the Section to show all options, or compress it after finished  
+* Add New section to control default behavior for a new item  
+* Delete Section to remove from the menu  
+* Duplicate Section will add a copy to the bottom of the menu as a direct copy
