@@ -55,10 +55,10 @@ Each Menu has separate features and functions:
 * Custom File Path - File Picker so you can use any animation file
   
 # **EXPORT/IMPORT**
-Export current Automatic Recognition settings
+Export current Automatic Recognition settings  
 Import Automatic Recognition settings  
   
-#Expand/Add/Delete/Duplicate  
+# **Expand/Add/Delete/Duplicate**  
 * Expand the Section to show all options, or compress it after finished  
 * Add New section to control default behavior for a new item  
 * Delete Section to remove from the menu  
