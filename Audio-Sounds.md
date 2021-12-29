@@ -1,6 +1,10 @@
 ## Audio/Sound  
 As of Automated Animations version 1.0, the Sound/Audio options have been completely reworked. Now, all Animation sections can have sounds added that pair directly with the given animation. **Sound can be added both on the item directly, and within the Automatic Recognition menu.**  
   
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/ItemTab.JPG">
+</p>  
+  
 Each Audio section provides a file picker to choose the file or file path, and the following options:  
 1. **Volume**: 0 - 1  
 2. **Delay**: Delays the start of the audio in milliseconds  
