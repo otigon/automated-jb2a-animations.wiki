@@ -4,7 +4,7 @@
 * [Module Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Module-Settings)
 * [Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)
 * [Customizing Animations](https://github.com/otigon/automated-jb2a-animations/wiki#customize-animation)
-* [Adding Sounds](https://github.com/otigon/automated-jb2a-animations/wiki/Audio-Sounds)
+* [Adding Sounds](https://github.com/otigon/automated-jb2a-animations/wiki/Adding-Sounds)
 * [General Settings](https://github.com/otigon/automated-jb2a-animations/wiki#general-settings)
 
 ## Module Overview  
