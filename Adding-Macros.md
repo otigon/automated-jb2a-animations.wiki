@@ -36,4 +36,4 @@ From within the Automatic Recognition menu, Macros can be used in 2 ways:
 Macros on Items can be played in one of 2 ways.  
 1. **Concurrent with Animation**: The Macro will play alongside the Animation Sequence (at the same time)  
 2. **Await Macro Completion**: The Macro will be played "inside" the Sequence. This means the Macro will finish running before the Animation Sequence begins.  
-3. **Macro with No Animation**: If this option is used, the Animation Menu options will be ignored and ONLY the Macro will be used.  
+3. **Macro with No Animation**: If this option is used, the Animation Menu options will be ignored and ONLY the Macro will be used. **NOTE** If Any SOUND is still defined on the animation field, it will also play with the Macro  
