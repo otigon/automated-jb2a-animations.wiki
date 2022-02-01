@@ -13,7 +13,7 @@ For individual Items, in the A-A menu, Macros can be used if:
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/DisabledMacro.jpg">
 </p>  
   
-## Play Options  
+## When to Play: Options  
 Macros can be played in one of 2 ways.  
 1. **Concurrent with Animation**: The Macro will play alongside the Animation Sequence (at the same time)  
 2. **Await Macro Completion**: The Macro will be played "inside" the Sequence. This means the Macro will finish running before the Animation Sequence begins.  
