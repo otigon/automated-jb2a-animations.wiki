@@ -30,3 +30,10 @@ From within the Automatic Recognition menu, Macros can be used in 2 ways:
 1. **In conjunction with a defined Animation**: This means a given field has an Animation defined within A-A, at which point the **When to Play** Section would use either ***Concurrent with Animation*** or ***Await Macro Completion***  
   
 2. **Without any Animation assigned to the field**: In this instance, you can leave all Animation fields blank and choose *Macro with No Animation* in the **When to Play** field.  
+  
+## Options
+**When to Play**  
+Macros on Items can be played in one of 2 ways.  
+1. **Concurrent with Animation**: The Macro will play alongside the Animation Sequence (at the same time)  
+2. **Await Macro Completion**: The Macro will be played "inside" the Sequence. This means the Macro will finish running before the Animation Sequence begins.  
+3. **Macro with No Animation**: If this option is used, the Animation Menu options will be ignored and ONLY the Macro will be used.  
