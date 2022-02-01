@@ -2,4 +2,8 @@ Automated Animations version 2.0 and above has the ability to use Macros in seve
   
 # On Items  
   
+For individual Items, in the A-A menu, Macros can be used if:  
+1. The Item is "Customized" with an Animation  
+2. Animations are Disabled on the item (This will forego any A-A Animations and only play the macro, and sound if selected)  
+
 # Automatic Recognition Menu
