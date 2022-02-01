@@ -11,6 +11,6 @@ For individual Items, in the A-A menu, Macros can be used if:
 # Automatic Recognition Menu  
 2. Animations are Disabled on the item (This will forego any A-A Animations and only play the macro, and sound if selected)  
 <p align="center">
-  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/DisbledItemMacro.jpg">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/DisabledMacro.jpg">
 </p>  
   
