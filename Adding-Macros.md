@@ -45,10 +45,12 @@ Data passed to the Marco includes the following:  **[Workflow, SystemData, ...Us
   
 ## Workflow  
 * **args[0]**  
+  
 The Workflow is the originating data that triggered Automated Animations. Typically this is the Chat Message data, but can also be specific Hooks. For example, if you are on DnD 5e and using Midi-QOL then most workflows (except items with Templates) will be the Midi-QOL data.  
   
 ## System Data  
 * **args[1]**  
+  
 The compiled Data from Automated Animations includes the following:  
 1. **sourceToken** : The originating Token on the canvas that used the item  
 2. **actor** : The actor to which the **sourceToken** belongs.  
@@ -59,6 +61,7 @@ There is more data passed, but the majority pertains solely to Automated Animati
   
 ## User Data  
 * **args[2, 3, ....]**  
+  
 User Input data is passed using the **Send Args** field of the Macro section. This field accepts arguments separated by commas.  
 - For example: The following is input into the **Send Args** field - **red axe, 3, true**. When the data is passed to the Macro, the **args** will read 
  
