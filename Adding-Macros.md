@@ -13,9 +13,16 @@ For individual Items, in the A-A menu, Macros can be used if:
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/DisabledMacro.jpg">
 </p>  
   
-## When to Play: Options  
-Macros can be played in one of 2 ways.  
+## Options
+**When to Play**  
+Macros on Items can be played in one of 2 ways.  
 1. **Concurrent with Animation**: The Macro will play alongside the Animation Sequence (at the same time)  
 2. **Await Macro Completion**: The Macro will be played "inside" the Sequence. This means the Macro will finish running before the Animation Sequence begins.  
   
 # Automatic Recognition Menu  
+  
+Macros inside the Automatic Recognition menu can be added by pressing the Keyboard Icon next to the Name Field. This button will Toggle the Macro field on/off.  
+<p align="center">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AutorecMacro.jpg">
+</p>  
+  
