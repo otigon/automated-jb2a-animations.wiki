@@ -60,6 +60,8 @@ There is more data passed, but the majority pertains solely to Automated Animati
 ## User Data  
 **args[2, 3, ....]**  
 User Input data is passed using the **Send Args** field of the Macro section. This field accepts arguments separated by commas.  
-- For example: The following is input into the **Send Args** field - **red axe, 3, true**. When the data is passed to the Macro, the **args** will read **args[2] = red axe**  
+- For example: The following is input into the **Send Args** field - **red axe, 3, true**. When the data is passed to the Macro, the **args** will read 
+ 
+**args[2] = red axe**  
 **args[3] = 3**  
 **args[4] = true**
