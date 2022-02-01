@@ -5,7 +5,7 @@ Automated Animations version 2.0 and above has the ability to use Macros in seve
 For individual Items, in the A-A menu, Macros can be used if:  
 1. The Item is "Customized" with an Animation  
 <p align="center">
-  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/CustomItemMacro.jpg">
+  <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/.jpg">
 </p>  
   
 # Automatic Recognition Menu  
