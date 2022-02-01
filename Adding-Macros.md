@@ -41,7 +41,7 @@ Macros on Items can be played in one of 2 ways.
 3. **Macro with No Animation**: If this option is used, the Animation Menu options will be ignored and ONLY the Macro will be used. **NOTE** If Any SOUND is still defined on the animation field, it will also play with the Macro  
   
 # Available Data  
-Data passed to the Marco includes the following:  [Workflow, SystemData, ...UserInput]
+Data passed to the Marco includes the following:  **[Workflow, SystemData, ...UserData]**
   
 ## Workflow  
 **args[0]**
