@@ -41,9 +41,18 @@ Macros on Items can be played in one of 2 ways.
 3. **Macro with No Animation**: If this option is used, the Animation Menu options will be ignored and ONLY the Macro will be used. **NOTE** If Any SOUND is still defined on the animation field, it will also play with the Macro  
   
 # Available Data  
-Data passed to the Marco includes the following:  
+Data passed to the Marco includes the following:  [Workflow, SystemData, ...UserInput]
 1. **args[0]** - Workflow: The originating workflow that triggered Automated Animations.  
 - This will be either a Chat Message or Hook. For example, if you are on DnD 5e and using Midi-QOL then most workflows (except items with Templates) will be the Midi-QOL data.  
 2. **args[1]** - System Data: This is the compiled data from Automated Animations that it uses to run all Animations. This is also the most reliable method to configure your macros.  
 3. **args[2....]** - User Input data is passed starting with **args[2]**. This data is input in the **Send Args** field of the Macro section. This field accepts arguments separated by commas.  
 - For example: The following is input into the **Send Args** field - **red axe, 3, true**. When the data is passed to the Macro, the **args** will read **args[2] = red axe**, **args[3] = 3**, **args[4] = true**.  
+  
+## System Data  
+The compiled Data from Automated Animations includes the following:  
+1. **sourceToken** : The originating Token on the canvas that used the item  
+2. **actor** : The actor to which the **sourceToken** belongs.  
+3. **allTargets** : All targets of the User as an Array  
+4. **hitTargets** : an Array of "hit" targets if the item used was an attack roll. (Currently only works on DnD5e with Midi-QOL and PF2e)  
+5. **item** : The Item that was used  
+There is more data passed, but the majority pertains solely to Automated Animations and may be subject to change.  
