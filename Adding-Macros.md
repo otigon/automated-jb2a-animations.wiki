@@ -26,3 +26,7 @@ Macros inside the Automatic Recognition menu can be added by pressing the Keyboa
   <img src="https://github.com/otigon/automated-jb2a-animations/blob/main/pictures/AutorecMacro.jpg">
 </p>  
   
+From within the Automatic Recognition menu, Macros can be used in 2 ways:  
+1. In conjunction with a defined Animation: This means a given field has an Animation defined within A-A, at which point the **When to Play** Section would use wither *Concurrent with Animation* or *Await Macro Completion**  
+  
+2. Without any Animation assigned to the field: In this instance, you can leave all Animation fields blank and choose *Macro with No Animation* in the **When to Play** field.  
