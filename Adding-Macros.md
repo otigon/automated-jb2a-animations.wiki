@@ -2,6 +2,8 @@ Automated Animations version 2.0 and above has the ability to use Macros in seve
   
 # Adding Macros  
   
+**Settings on the ITEM will always take precedence over settings on the Automatic Recognition Menu**  
+  
 ## On Items  
   
 For individual Items, in the A-A menu, Macros can be used if:  
