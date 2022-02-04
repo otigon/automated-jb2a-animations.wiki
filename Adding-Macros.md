@@ -69,4 +69,8 @@ User Input data is passed using the **Send Args** field of the Macro section. Th
  
 * **args[2] = red axe**  
 * **args[3] = 3**  
-* **args[4] = true**
+* **args[4] = true**  
+  
+# Example use of the Macro Field  
+Lets say we are completely disabling an animation on a single Item and wish to use a Macro in its place. For a sample, let's replace the Fire Bolt Animation on an item.  
+First, lets set the macro name to newFireBolt and the type to Script, then in the command line type ``console.log(args)``.
