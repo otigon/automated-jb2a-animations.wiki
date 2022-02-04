@@ -74,4 +74,19 @@ User Input data is passed using the **Send Args** field of the Macro section. Th
 # Example use of the Macro Field  
 Lets say we are completely disabling an animation on a single Item and wish to use a Macro in its place. For a sample, let's replace the Fire Bolt Animation on an item.  
 First, lets set the macro name to newFireBolt and the type to Script, then in the command line type ``console.log(args)``  
-Next, target a token and roll your Fire Bolt item with the Attack and Damage. In the console (F12) you will now see what you have available to you. The output is an Array of items as noted in the Sections above. For this exercise we will now set a constant in our Macro as ``const 
+  
+Next, target a token and roll your Fire Bolt item with the Attack and Damage. In the console (F12) you will now see what you have available to you. The output is an Array of items as noted in the Sections above. For this exercise we will now set a constant in our Macro as ``const data = args[1]``. This will give us access to the compiled Data structure from Automated Animations.  
+  
+Now let's write our code. I'll use a simple macro to recreate an attack using Sequencer:  
+```
+const data = args[1];
+
+let fireBolt = new Sequence();
+for (let target of data.allTargets) {
+fireBolt.effect()
+ .file(jb2a.fire_bolt.blue)
+ .atLocation(data.sourceToken)
+ .stretchTo(target)
+}
+fireBolt.play()
+```
