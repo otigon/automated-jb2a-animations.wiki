@@ -73,18 +73,38 @@ User Input data is passed using the **Send Args** field of the Macro section. Th
   
 # Example use of the Macro Field  
 Lets say we are completely disabling an animation on a single Item and wish to use a Macro in its place. For a sample, let's replace the Fire Bolt Animation on an item.  
-First, lets set the macro name to newFireBolt and the type to Script, then in the command line type ``console.log(args)``  
+  
+First, lets set the macro name to newFireBolt and the type to Script, then in the command line type ``console.log(args)``. Then on our item we will put the exact macro name into the **Macro Name** field.  
   
 Next, target a token and roll your Fire Bolt item with the Attack and Damage. In the console (F12) you will now see what you have available to you. The output is an Array of items as noted in the Sections above. For this exercise we will now set a constant in our Macro as ``const data = args[1]``. This will give us access to the compiled Data structure from Automated Animations.  
   
 Now let's write our code. I'll use a simple macro to recreate an attack using Sequencer:  
+  
 ```js
 const data = args[1];
 
 let fireBolt = new Sequence();
 for (let target of data.allTargets) {
 fireBolt.effect()
- .file(jb2a.fire_bolt.blue)
+ .file("jb2a.fire_bolt.blue")
+ .atLocation(data.sourceToken)
+ .stretchTo(target)
+}
+fireBolt.play()
+```
+Now, when you attack it will execute the macro and play the animation Sequence as defined above.  
+
+Let's take this a step further and say you have a single macro that is used across multiple items and you want to change the color of the Fire Bolt without writing separate Macros. For this, we can use the **Send Args** field to send even more data to the macro. In this example let's dynamically set the color of the animation with a variable and send that from the Item.  
+  
+In the **Send Args** field I will simply put **purple** to send that to the Macro. Using our ``console.log(args)`` statement you will see that ``args[2] = purple``. We can now change our Macro above to accommodate this.  
+```js
+const data = args[1];
+const color = args[2] !== undefined ? args[2] : "blue";
+
+let fireBolt = new Sequence();
+for (let target of data.allTargets) {
+fireBolt.effect()
+ .file(`jb2a.fire_bolt.${color}`)
  .atLocation(data.sourceToken)
  .stretchTo(target)
 }
