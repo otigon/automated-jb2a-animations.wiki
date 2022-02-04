@@ -59,7 +59,8 @@ The compiled Data from Automated Animations includes the following:
 3. **allTargets** : All targets of the User as an Array  
 4. **hitTargets** : an Array of "hit" targets if the item used was an attack roll. (Currently only works on DnD5e with Midi-QOL and PF2e)  
 5. **item** : The Item that was used  
-There is more data passed, but the majority pertains solely to Automated Animations and may be subject to change.  
+  
+**There is more data passed, but the majority pertains solely to Automated Animations and may be subject to change.**  
   
 ## User Data  
 * **args[2, 3, ....]**  
