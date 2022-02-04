@@ -109,4 +109,5 @@ fireBolt.effect()
  .stretchTo(target)
 }
 fireBolt.play()
-```
+```  
+I have set a constant as **color** and assigned it to the data in ``args[2]``, there is also a fallback in case ``args[2]`` was left blank. Now when we use the item a Purple fire bolt animation will play.  
