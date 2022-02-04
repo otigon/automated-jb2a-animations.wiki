@@ -78,7 +78,7 @@ First, lets set the macro name to newFireBolt and the type to Script, then in th
 Next, target a token and roll your Fire Bolt item with the Attack and Damage. In the console (F12) you will now see what you have available to you. The output is an Array of items as noted in the Sections above. For this exercise we will now set a constant in our Macro as ``const data = args[1]``. This will give us access to the compiled Data structure from Automated Animations.  
   
 Now let's write our code. I'll use a simple macro to recreate an attack using Sequencer:  
-```
+```js
 const data = args[1];
 
 let fireBolt = new Sequence();
