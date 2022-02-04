@@ -96,7 +96,7 @@ Now, when you attack it will execute the macro and play the animation Sequence a
 
 Let's take this a step further and say you have a single macro that is used across multiple items and you want to change the color of the Fire Bolt without writing separate Macros. For this, we can use the **Send Args** field to send even more data to the macro. In this example let's dynamically set the color of the animation with a variable and send that from the Item.  
   
-In the **Send Args** field I will simply put **purple** to send that to the Macro. Using our ``console.log(args)`` statement you will see that ``args[2] = purple``. We can now change our Macro above to accommodate this.  
+In the **Send Args** field I will type **purple** to send that to the Macro. Using our ``console.log(args)`` statement you will see that ``args[2] = purple``. We can now change our Macro above to accommodate this.  
 ```js
 const data = args[1];
 const color = args[2] !== undefined ? args[2] : "blue";
