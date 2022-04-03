@@ -24,7 +24,14 @@ Except for unique Active Effects, it is highly recommended to set these up throu
 ## Known Module compatibility  
 **NOTE** Due to the large number of modules that deal with Active Effects, I cannot guarantee this system will work with them all. However, it should be robust enough to work, but please log any issues with module incompatibility that you find.  
   
-### 
+### DFred's Convenient Effects  
+The A-A Active Effect integration has been tested successfully with DFred's CE. Animations will activate when applying AE's either through the CE menu and when used with Midi-QOL for application.  
+  
+### Midi-QOL  
+Works with all Midi-QOL aspects  
+  
+### Active Auras  
+When using the Active Auras module by Kandashi, Active Effects with an animation defined either on the AE or in the Autorec Menu will be applied/removed to tokens when they enter/leave the Aura of that item.  
 # PF2e System  
   Future Release
 # PF1 System  
