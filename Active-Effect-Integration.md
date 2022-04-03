@@ -3,8 +3,10 @@
 1. Through the Active Effect tab in the Automatic Recognition menu   
 2.  Customized on the Active Effect through the **A-A** button in the header  
   
+### Animations Types  
 Animations defined for Active Effects are intended to be placed on that Token only, and do not consider any targets. As such, they are limited to animations defined from the **On-Token**, **Auras**, and a subset of the **Preset** menus (Shield, Bless, and future presets that effect only the Source Token)  
   
+### Animation Removal  
 If the animations are set to **persistent**, the effects will be automatically removed when the Active Effect is removed. Additionally, when using Midi-QOL that module already removes Persistent Sequencer effects on the Canvas tied to the Item that generated the Concentration Active Effect (requires Midi-QOL to handle your Concentration). I have expanded the Concentration removal to also delete Persistent effects for Template animations when they are spawned as Tiles (Overhead and Ground).  
   
 Except for unique Active Effects, it is highly recommended to set these up through the Automatic Recognition menu as it is a multi-step process to set-up most Active Effects in 5e.  
