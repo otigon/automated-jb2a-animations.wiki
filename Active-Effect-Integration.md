@@ -9,7 +9,6 @@ if (args[0] === "on") {
    .animation()
     .on(data.sourceToken)
     .fadeOut(500)
-    .opacity(0)
    .play()
 }
 
@@ -19,7 +18,6 @@ if (args[0] === "off") {
    .animation()
     .on(data.sourceToken)
     .fadeIn(500)
-    .opacity(1)
    .play()
 }
 ```  
