@@ -112,3 +112,29 @@ fireBolt.effect()
 fireBolt.play()
 ```  
 I have set a constant as **color** and assigned it to the data in ``args[2]``, there is also a fallback in case ``args[2]`` was left blank. Now when we use the item a Purple fire bolt animation will play.  
+  
+# Active Effect Macros  
+An exception to the **args** passed to the Macro is with Active Effects (5e Only for now):  
+* ``args[0]`` in Macros for Active Effects will be either ``on`` of ``off``, depending on the status of the Active Effect.  
+* Example Macro: This example Macro will fade the Token Opacity to ``0`` when the Active Effect is created, and return it to ``Opacity 1`` when the Active Effect is removed.  
+```js
+if (args[0] === "on") {
+ let data = args[1];
+  new Sequence()
+   .animation()
+    .on(data.sourceToken)
+    .fadeOut(500)
+    .opacity(0)
+   .play()
+}
+
+if (args[0] === "off") {
+ let data = args[1];
+  new Sequence()
+   .animation()
+    .on(data.sourceToken)
+    .fadeIn(500)
+    .opacity(1)
+   .play()
+}
+```
