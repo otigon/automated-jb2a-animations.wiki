@@ -1,5 +1,5 @@
 # Active Effect Macros  
-An exception to the **args** passed to the Macro is with Active Effects (5e Only for now):  
+An exception to the **args** passed to the Macro is with Active Effects:  
 * ``args[0]`` in Macros for Active Effects will be either ``on`` of ``off``, depending on the status of the Active Effect.  
 * Example Macro: This example Macro will fade the Token Opacity to ``0`` when the Active Effect is created, and return it to ``Opacity 1`` when the Active Effect is removed.  
 ```js
@@ -25,7 +25,6 @@ if (args[0] === "off") {
 ```  
   
 # DnD 5e system  
-**W.I.P. for release of A-A version 3.0.0**  
   
   Active Effect animations in 5e can be defined in 2 ways.  
 1. Through the Active Effect tab in the Automatic Recognition menu   
