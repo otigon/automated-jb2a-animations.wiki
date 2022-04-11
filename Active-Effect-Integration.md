@@ -59,7 +59,11 @@ Works with all Midi-QOL aspects
   
 ### Active Auras  
 When using the Active Auras module by Kandashi, Active Effects with an animation defined either on the AE or in the Autorec Menu will be applied/removed to tokens when they enter/leave the Aura of that item.  
+  
 # PF2e System  
-  Future Release
+Existing "Conditions" (i.e. those on the Token HUD) can be defined from the Automatic Recognition Menu (Active Effects Tab). The same goes for All Ruleset effect types that are applied to Token via drag-n-drop. These effects can also have animations defined on the Items, which will take precendence over the Autorec menu. Effects set to persistent will auto-delete when the Effect is ended, or toggled off.  
+  
 # PF1 System  
-  Future Release
+Existing System buffs can be defined from the Automatic Recognition Menu (Active Effects Tab) to play the effect when the Buff is toggled on. If set to persistent, the animation will end when the Buff is toggled off. Buffs can have customized animations when created and added to the Buff tab of the token/actor sheet.  
+The "Buffs" created this way are essentially Items that create Active Effects when toggled on/off.  
+  
