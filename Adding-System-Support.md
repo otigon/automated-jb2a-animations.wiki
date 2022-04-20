@@ -26,4 +26,15 @@ If you are using the ``createChatMessage`` hook it is important to be able to se
 After registering the Hooks, and sending the hook data to a function, you'll need to call ``const handler = await systemData.make(message or hook data here)``. This then sends the data to ``system-data.js`` in ``src/system-handlers``. The next step requires creating a ``static async`` function in ``getdata-by-system.js`` in the same folder location. Use the existing ones as an example of what should be returned.  
   
 The full workflow goes something like:  
-**Hook Fires => Function Runs and separates out attack/damage if needed => Send data to the ``system-data.js`` file => system data is compiled in ``getdata-by-system.js`` => Handler is returned to the Function.  Then finally a simple call of ``trafficCop(handler)`` will get the animations started.
+
+* autoAnimations.js  
+Hook calls and sends the data to the function. The function then separates out attack/damage if needed and calls ``const handler = await systemData.make(message or hook data here)``  
+  
+* system-data.js  
+Sends the received data to  
+  
+* getdata-by-system.js  
+This compiles all the data to get the Item, Source Token and any Targets and sends the data back to compile all the relevant A-A data. This is then returned to the handler constant in  
+  
+* autoAnimations.js  
+After compiling the Handler, a quick check to ensure ``handler.item`` and ``handler.sourceToken`` both exists before sending it to ``trafficCop(handler)``  
