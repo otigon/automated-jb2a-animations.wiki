@@ -65,7 +65,7 @@ The compiled Data from Automated Animations includes the following:
 ## User Data  
 * **args[2]**  
   
-User Input data is passed using the **Send Args** field of the Macro section. This field accepts strings separated by commas, and sends them to the Macro as an ``Array`` in ``args[2].  
+User Input data is passed using the **Send Args** field of the Macro section. This field accepts strings separated by commas, and sends them to the Macro as an ``Array`` in ``args[2]``.  
 - For example: The following is input into the **Send Args** field - **red axe, 3, true**. When the data is passed to the Macro, the **args** will read 
  
 **args[2] = [red axe, 3, true]** 
