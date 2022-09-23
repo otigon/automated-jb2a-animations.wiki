@@ -1,4 +1,4 @@
-# Welcome to the Automated Animations wiki!
+# Welcome to the Automated Animations wiki! S
 
 ## Table of Contents  
 * [Module Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Module-Settings)
