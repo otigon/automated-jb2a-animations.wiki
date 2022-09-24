@@ -1,3 +1,6 @@
+## **NOTE**: In most Instances Automated Animations only needs access to the Item being used. As well as a way to differentiate between Attack and Damage rolls if the system rolls those separately. 
+    
+
 Automated Animations access to a few key pieces of information for the module to work.  
   
 # Required Data
@@ -7,6 +10,8 @@ Automated Animations access to a few key pieces of information for the module to
   
 For MOST systems, this data is obtained using the **createChatMessage** hook. Other systems, such as Warhammer, provide system specific hooks that can be  used to grab the information.  
   
+
+
 Furthermore, many systems roll separately for Attack and Damage. The Chat Message needs to be evaluated in these cases to determine if the player is rolling an Attack or Damage, OR in some cases the item has neither an Attack OR Damage roll, so that would need to be evaluated as well.  
   
 To check if your system has this data, you can start by putting ``CONFIG.debug.hooks = true`` into the dev Console (F12). Now, every time you use an Item Hook calls will display and you can investigate and search for the data. Generally the ``createChatMessage`` hook will contain some of the data. Using the DnD5e CORE system as an example:  
