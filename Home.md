@@ -6,6 +6,7 @@
 * [Module Settings](https://github.com/otigon/automated-jb2a-animations/wiki/Module-Settings)
 * [Global Automatic Recognition](https://github.com/otigon/automated-jb2a-animations/wiki/Automatic-Recognition)
 * [Animation Menu Overview](https://github.com/otigon/automated-jb2a-animations/wiki/Animation-Menus)
+* [Animation Types](https://github.com/otigon/automated-jb2a-animations/wiki/Animation-Types)
 * [Configuring Animations](https://github.com/otigon/automated-jb2a-animations/wiki/Configure-Effects)
 * [Adding Macros](https://github.com/otigon/automated-jb2a-animations/wiki/Adding-Macros)
 * [Active Effects](https://github.com/otigon/automated-jb2a-animations/wiki/Active-Effects)
