@@ -3,11 +3,9 @@ Each category denotes how the **Primary Animation** section will play its animat
   
 ## Melee  
 <p align="center">
-<video width=600 autoplay="autoplay" loop src="images/Melee.mp4"></video>
+<video width=600 autoplay="autoplay" loop src="images/ActiveEffect.gif"></video>
 </p>
 Melee Animations function 2 ways and requires a Target to function.  
-
-
 
 1. Mimics the swing of a Melee attack when in close quarters  
 2. Allows for setting a "Range" style attack in the Range Switch section to use when outside of melee distance  
