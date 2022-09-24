@@ -3,7 +3,7 @@ Each category denotes how the **Primary Animation** section will play its animat
   
 ## Melee  
 <p align="center">
-<video width=600 autoplay="autoplay" loop src="videos/Melee.mp4"></video>
+<video width=600 autoplay="autoplay" loop src="images/Melee.mp4"></video>
 </p>
 Melee Animations function 2 ways and requires a Target to function.  
   
@@ -12,14 +12,14 @@ Melee Animations function 2 ways and requires a Target to function.
   
 ## Range  
 <p align="center">
-<video width=600 autoplay="autoplay" loop src="videos/Range.mp4"></video>
+<video width=600 autoplay="autoplay" loop src="images/Range.mp4"></video>
 </p>
 
 Range Animations are intended for all Range style attacks and require a Target to function.
   
 ## On Token  
 <p align="center">
-<video width=600 autoplay="autoplay" loop src="videos/OnToken.mp4"></video>
+<video width=600 autoplay="autoplay" loop src="images/OnToken.mp4"></video>
 </p>
 
 On Token Animations can be configured to play on Targets, Self, Both, or Target defaulting to Self (if not targets selected). This Animation type plays directly on the given token.  
@@ -27,14 +27,14 @@ On Token Animations can be configured to play on Targets, Self, Both, or Target 
 
 ## Templates  
 <p align="center">
-<video width=500 autoplay="autoplay" loop src="videos/Template.mp4"></video>
+<video width=500 autoplay="autoplay" loop src="images/Template.mp4"></video>
 </p>
   
 Template Animations require a Template to be placed as part of the Item use (or placed manually before item use for systems that do not automate this).  
   
 ## Aura  
 <p align="center">
-<video width=500 autoplay="autoplay" loop src="videos/Aura.mp4"></video>
+<video width=500 autoplay="autoplay" loop src="images/Aura.mp4"></video>
 </p>
   
 Aura Animations are Persistent Animations that stick to the Token. They are intended for emanating type effects outward from a location.
