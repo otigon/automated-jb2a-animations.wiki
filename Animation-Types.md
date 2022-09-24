@@ -6,9 +6,7 @@ Each category denotes how the **Primary Animation** section will play its animat
 <video width=600 autoplay="autoplay" loop src="images/Melee.mp4"></video>
 </p>
 Melee Animations function 2 ways and requires a Target to function.  
-  
 
-https://user-images.githubusercontent.com/73318661/192075132-9e817bd2-c1e9-44f8-88d7-0e1c2c9d76c7.mp4
 
 
 1. Mimics the swing of a Melee attack when in close quarters  
