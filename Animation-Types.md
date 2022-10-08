@@ -22,9 +22,7 @@ On Token Animations can be configured to play on Targets, Self, Both, or Target 
   
 
 ## Templates  
-<p align="center">
 ![Template Animation](https://github.com/otigon/automated-jb2a-animations/blob/main/videos/Template.gif)
-</p>
   
 Template Animations require a Template to be placed as part of the Item use (or placed manually before item use for systems that do not automate this).  
   
