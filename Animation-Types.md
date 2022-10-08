@@ -3,7 +3,7 @@ Each category denotes how the **Primary Animation** section will play its animat
   
 ## Melee  
 
-![Melee Animation](https://github.com/otigon/automated-jb2a-animations/blob/main/videos/Melee.mp4)
+![Melee Animation](https://github.com/otigon/automated-jb2a-animations/blob/main/videos/Melee.gif)
 
 Melee Animations function 2 ways and requires a Target to function.  
 
