@@ -2,9 +2,9 @@
 Each category denotes how the **Primary Animation** section will play its animation.  
   
 ## Melee  
-<p align="center">
+
 ![Melee Animation](https://github.com/otigon/automated-jb2a-animations/blob/main/videos/Melee.mp4)
-</p>
+
 Melee Animations function 2 ways and requires a Target to function.  
 
 1. Mimics the swing of a Melee attack when in close quarters  
