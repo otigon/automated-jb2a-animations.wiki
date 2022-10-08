@@ -3,7 +3,7 @@ Each category denotes how the **Primary Animation** section will play its animat
   
 ## Melee  
 <p align="center">
-<video width=600 autoplay="autoplay" loop src="[images/ActiveEffect.gif](https://github.com/otigon/automated-jb2a-animations/blob/main/videos/Melee.mp4)"></video>
+<video width=600 autoplay="autoplay" loop src="https://github.com/otigon/automated-jb2a-animations/blob/main/videos/Melee.mp4"></video>
 </p>
 Melee Animations function 2 ways and requires a Target to function.  
 
