@@ -21,9 +21,9 @@ To check if your system has this data, you can start by putting ``CONFIG.debug.h
   
 # Registering Settings and Hooks in A-A  
   
-* Specific settings can be created in the ``settings.js`` file under the ``src`` folder  
+* Specific settings can be created in the ``initSettings.js`` file under the ``src`` folder  
   
-* Hooks should be registered for the game system in the ``autoAnimations.js`` file also located in the ``src`` folder. This starts on line 193. Create and reference specific functions that should be called when the Hook is activated. You can reference the ``DnD 5e`` method at line 541 for handling all the different attack/damage rolls.  
+* Hooks should be registered for the game system by creating a new file in the ``src/system-support`` folder. Reference the ``aa-dnd5e.js`` file as a template for registering the hooks and parsing relevant data. This should provide an exported function named ``systemHooks()`` that contains all the necessary Hooks to register. Be sure to add this to the ``index.js`` file in this folder to export as the game system id.
   
 If you are using the ``createChatMessage`` hook it is important to be able to separate out Attack and Damage rolls if your system has those and rolls them separately. Otherwise animations will fire every time something is rolled.  At the start of the function you should also use ``if (msg.user.id !== game.user.id) { return };`` to prevent animations being created from every connected client.  
 
@@ -32,7 +32,7 @@ After registering the Hooks, and sending the hook data to a function, you'll nee
   
 The full workflow goes something like:  
 
-* autoAnimations.js  
+* index.js  
 Hook calls and sends the data to the function. The function then separates out attack/damage if needed and calls ``const handler = await systemData.make(message or hook data here)``  
   
 * system-data.js  

@@ -4,13 +4,6 @@ Automated Animations version 2.0 and above has the ability to use Macros in seve
   
 ### Options
 **When to Play**  
-Macros can be played in one of 3 ways.  
-1. **Concurrent with Animation**: The Macro will play alongside the Animation Sequence (at the same time)  
-2. **Await Macro Completion**: The Macro will be played "inside" the Sequence. This means the Macro will finish running before the Animation Sequence begins.  
-3. **Macro Only, no Animation:** ONLY the macro will play, no animations
-  
-### Options
-**When to Play**  
 Macros on Items can be played in one of 2 ways.  
 1. **Concurrent with Animation**: The Macro will play alongside the Animation Sequence (at the same time)  
 2. **Await Macro Completion**: The Macro will be played "inside" the Sequence. This means the Macro will finish running before the Animation Sequence begins.  
@@ -19,9 +12,14 @@ Macros on Items can be played in one of 2 ways.
 **Macro Name**  
 The Name field for the Macro accepts 3 types.  
 1. The EXACT Name of the macro that exists in the Game world
-2. The Compendium reference for a Macro stored in said compendium. Noted as ``Compendium.[module name or just the word "world"].[compendium name].[macro name or ID]``  
-3. From the Item Macro module. Set the Name EXACTLY to ItemMacro, and the stored Item Macro will be used.
+2. The Compendium reference for a Macro stored in said compendium. Noted as ``Compendium.[module name or just the word "world"].[compendium name].[macro name or ID]``. A-A provides an Autocomplete datalist to help quick add macros, even from compendiums  
+3. From the Item Macro module. Set the Name EXACTLY to `ItemMacro`, and the stored Item Macro will be used.
   
+**Sending Data to the Macro**  
+In the `Send Args` field, you can send your own data to the macro in one of two ways.  
+* Strings can be sent separated by commas. This will be provided in `args[2]` as an array of the string elements.  
+* You can send an Object to the macro simply by writing out the data in Object format. This is a `textarea` input so there is no formatting checks until the workflow starts.  
+
 # Available Data  
 Data passed to the Marco includes the following:  **[Workflow, SystemData, ...UserData]**
   

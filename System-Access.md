@@ -5,13 +5,13 @@
 
 Automated Animations provides the ``AutomatedAnimations`` class to access the Automatic Recognition menu, or to play Animations from an external source  
   
-### **AutomatedAnimations.PlayAnimation(sourceToken, targets, item, options)**  
-* sourceToken: ``Object`` The token using the Item  
-* targets: ``Array`` or ``Set`` of targets for the animation  
+### **AutomatedAnimations.playAnimation(sourceToken, targets, item, options)**  
+* sourceToken: ``Object`` The token using the Item    
 * item: ``Object`` The item being used, or a pseudo Item object with a Name for Automatic Recognition as ``{name: "Dagger"}``  
   
 * Options:  
   * playOnMiss: ``Boolean`` - for whether "miss" type animations should play for Melee or Range attacks  
+  * targets: ``Array`` or ``Set`` of targets for the animation
   * hitTargets: ``Array`` or ``Set`` - of tokens that were "hit" for an attack
   * template: ``Object`` - An optional parameter to send a Template object or document to the handler  
   * reachCheck: ``Number`` - for additional range a token/item has for Reach in Melee attacks  
