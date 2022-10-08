@@ -17,9 +17,7 @@ Range Animations are intended for all Range style attacks and require a Target t
   
 ## On Token  
 ![On TOken Animation](https://github.com/otigon/automated-jb2a-animations/blob/main/videos/OnToken.gif)
-<p align="center">
-  <video width="460" height="300" src="https://github.com/otigon/automated-jb2a-animations/blob/main/videos/OnToken.gif">
-</p>
+
 On Token Animations can be configured to play on Targets, Self, Both, or Target defaulting to Self (if not targets selected). This Animation type plays directly on the given token.  
   
 
