@@ -5,7 +5,7 @@
 
 Automated Animations provides the ``AutomatedAnimations`` class to access the Automatic Recognition menu, or to play Animations from an external source  
   
-### **AutomatedAnimations.playAnimation(sourceToken, targets, item, options)**  
+### **AutomatedAnimations.playAnimation(sourceToken, item, options)**  
 * sourceToken: ``Object`` The token using the Item    
 * item: ``Object`` The item being used, or a pseudo Item object with a Name for Automatic Recognition as ``{name: "Dagger"}``  
   
